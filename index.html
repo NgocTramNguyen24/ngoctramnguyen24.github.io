@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clara Nguyen (Ngoc Tram) — Applied AI &amp; Creative Developer</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44' fill='none'%3E%3Cpath d='M12.5 5.2C20.5 4.3 26.5 4.7 32.5 5.6C37.2 6.3 39.2 9.4 39.5 14.5C40.1 22 39.8 27.8 39 33C38.2 37.5 35.1 39.4 29.8 39.6C22.5 39.9 16.5 39.7 11.2 39.1C6.8 38.6 4.7 35.6 4.5 30.2C4.2 23.2 4.5 17 5.2 11.8C5.8 7.5 8.2 5.7 12.5 5.2Z' fill='%23FAD8E0' stroke='%23202124' stroke-width='2.2'/%3E%3Cpath d='M11.2 27.2C12.4 22.8 14.2 18.8 15.3 18.8C16.3 18.8 15.8 23.4 15.6 26.6C16.8 22.4 19.2 18.8 20.8 18.8C22.1 18.8 21.7 24.4 23.1 26.4C24.5 28.1 26.8 25.4 28.4 21.2C29.8 17.5 30.8 14.2 31.2 12.8C30.4 16.5 29.1 22.2 29.3 25.6C29.5 27.6 31.3 27.8 33.4 26.2' stroke='%23202124' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M26.2 18.2C28.8 17.5 31.8 17.2 34.4 17.6' stroke='%23202124' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpath d='M12.8 32Q22.2 30.4 32.2 31.4' stroke='%23E85D88' stroke-width='2' stroke-linecap='round'/%3E%3Ccircle cx='34.2' cy='11.8' r='2' fill='%23E85D88'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Google 4-Color Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation (7 Sections: Home, About, Skills, Education, Projects, Experience, Contact) -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Ngoc Tram (Clara Nguyen) Portfolio Home">
+        <span class="brand-sig-badge" aria-hidden="true">
+          <svg viewBox="0 0 44 44" width="42" height="42" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Organic hand-drawn pastel pink squircle -->
+            <path d="M12.5 5.2 C20.5 4.3 26.5 4.7 32.5 5.6 C37.2 6.3 39.2 9.4 39.5 14.5 C40.1 22 39.8 27.8 39 33 C38.2 37.5 35.1 39.4 29.8 39.6 C22.5 39.9 16.5 39.7 11.2 39.1 C6.8 38.6 4.7 35.6 4.5 30.2 C4.2 23.2 4.5 17 5.2 11.8 C5.8 7.5 8.2 5.7 12.5 5.2 Z"
+                  fill="#FAD8E0" stroke="#202124" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- Soft hand-painted highlight -->
+            <path d="M9.6 11.5 C11.4 9.2 14.4 8.5 17.8 8.4" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.78"/>
+            <!-- Flowing hand-drawn cursive signature "nt" -->
+            <path d="M11.2 26.8 C12.4 22.4 14.2 18.6 15.3 18.6 C16.3 18.6 15.8 23.2 15.6 26.2 C16.8 22.1 19.2 18.6 20.8 18.6 C22.1 18.6 21.7 24.1 23.1 26 C24.5 27.7 26.8 25 28.4 20.8 C29.8 17.1 30.8 13.8 31.2 12.4 C30.4 16.1 29.1 21.8 29.3 25.2 C29.5 27.2 31.3 27.4 33.4 25.8"
+                  stroke="#202124" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- Hand-drawn t crossbar -->
+            <path d="M26.2 17.8 C28.8 17.1 31.8 16.8 34.4 17.2" stroke="#202124" stroke-width="2.05" stroke-linecap="round"/>
+            <!-- Delicate rose signature underline swoosh -->
+            <path d="M12.8 31.8 Q22.2 30.2 32.2 31.2" stroke="#E85D88" stroke-width="1.9" stroke-linecap="round"/>
+            <!-- Tiny hand-drawn rose sparkle dot -->
+            <circle cx="34.2" cy="11.4" r="1.9" fill="#E85D88"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brand.name">Ngoc Tram</span>
+          <span class="brand-sub" data-i18n="brand.role">Clara Nguyen</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active" data-i18n="nav.home">Home</a>
+        <a href="#about" class="nav-link" data-i18n="nav.about">About</a>
+        <a href="#skills" class="nav-link" data-i18n="nav.skills">Skills</a>
+        <a href="#toolbox" class="nav-link" data-i18n="nav.toolbox">Toolbox</a>
+        <a href="#background" class="nav-link" data-i18n="nav.background">Background</a>
+        <a href="#projects" class="nav-link" data-i18n="nav.projects">Projects</a>
+        <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <!-- Always-visible Utility Controls: EN/VN + Light/Dark + Mobile Menu -->
+      <div class="nav-controls">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="vi" aria-pressed="false">VN</button>
+        </div>
+
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode" title="Toggle Light / Dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4.5"/>
+            <line x1="12" y1="2" x2="12" y2="4.5"/>
+            <line x1="12" y1="19.5" x2="12" y2="22"/>
+            <line x1="4.93" y1="4.93" x2="6.7" y2="6.7"/>
+            <line x1="17.3" y1="17.3" x2="19.07" y2="19.07"/>
+            <line x1="2" y1="12" x2="4.5" y2="12"/>
+            <line x1="19.5" y1="12" x2="22" y2="12"/>
+            <line x1="4.93" y1="19.07" x2="6.7" y2="17.3"/>
+            <line x1="17.3" y1="6.7" x2="19.07" y2="4.93"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= 1. HERO VIEWPORT (Only Crisp Area on Initial Load) ================= -->
+    <div class="hero-viewport" id="home">
+      <section class="hero">
+        <div class="container hero-grid">
+        <!-- Left Column: Editorial Intro (EN / VN Exact Match) -->
+        <div class="hero-content">
+          <div class="sticker-pill pill-pink reveal-hero" style="--delay: 0.04s">
+            <span class="pulse-dot"></span>
+            <span data-i18n="hero.greeting">Hello, World!</span>
+          </div>
+
+          <p class="hero-intro reveal-hero" style="--delay: 0.1s" data-i18n="hero.intro">Hi, I'm</p>
+
+          <h1 class="hero-name-title reveal-hero" style="--delay: 0.16s">
+            <span class="name-gradient" id="typedHeadline">Clara Nguyen</span><span class="typing-cursor" aria-hidden="true">|</span>
+          </h1>
+
+          <p class="hero-alias reveal-hero" style="--delay: 0.22s" data-i18n="hero.alias">(Ngoc Tram)</p>
+
+          <p class="hero-role reveal-hero" style="--delay: 0.28s" data-i18n="hero.role">
+            Applied AI &amp; Creative Developer
+          </p>
+
+          <p class="hero-subtitle reveal-hero" style="--delay: 0.34s" data-i18n-html="hero.subtitle">
+            Exploring AI and creative technology<br />
+            to turn ideas into real-world products.
+          </p>
+
+          <div class="hero-actions reveal-hero" style="--delay: 0.4s">
+            <a href="#projects" class="btn btn-google-blue">
+              <span data-i18n="hero.ctaPrimary">View projects</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#contact" class="btn btn-contact-outline" data-i18n="hero.ctaSecondary">Contact</a>
+          </div>
+
+          <!-- Hero Social Icons: LinkedIn, GitHub, YouTube, Instagram -->
+          <div class="hero-socials reveal-hero" style="--delay: 0.46s" aria-label="Social Profiles">
+            <a href="https://www.linkedin.com/in/ngoctramnguyenhoang/" target="_blank" rel="noreferrer" class="hero-social-btn hsb-linkedin" aria-label="LinkedIn" title="LinkedIn">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor"><path d="M6.94 5a2 2 0 1 1-4-.002 2 2 0 0 1 4 .002ZM7 8.48H3V21h4V8.48Zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-4 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.72-2.91l.04-1.68Z"/></svg>
+            </a>
+            <a href="https://github.com/NgocTramNguyen24" target="_blank" rel="noreferrer" class="hero-social-btn hsb-github" aria-label="GitHub" title="GitHub">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2C6.475 2 2 6.475 2 12a9.994 9.994 0 0 0 6.838 9.488c.5.087.687-.213.687-.476 0-.237-.013-1.024-.013-1.862-2.512.463-3.162-.612-3.362-1.175-.113-.288-.6-1.175-1.025-1.413-.35-.187-.85-.65-.013-.662.788-.013 1.35.725 1.538 1.025.9 1.512 2.338 1.087 2.912.825.088-.65.35-1.087.638-1.337-2.225-.25-4.55-1.113-4.55-4.938 0-1.088.387-1.987 1.025-2.688-.1-.25-.45-1.275.1-2.65 0 0 .837-.262 2.75 1.026a9.28 9.28 0 0 1 2.5-.338c.85 0 1.7.112 2.5.337 1.912-1.3 2.75-1.024 2.75-1.024.55 1.375.2 2.4.1 2.65.637.7 1.025 1.587 1.025 2.687 0 3.838-2.337 4.688-4.562 4.938.362.312.675.912.675 1.85 0 1.337-.013 2.412-.013 2.75 0 .262.188.574.688.474A10.016 10.016 0 0 0 22 12c0-5.525-4.475-10-10-10Z"/></svg>
+            </a>
+            <a href="https://www.youtube.com/@jemlabb" target="_blank" rel="noreferrer" class="hero-social-btn hsb-youtube" aria-label="YouTube — Girl Kỹ Thuật" title="YouTube — Girl Kỹ Thuật">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814ZM9.545 15.568V8.432L15.818 12l-6.273 3.568Z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/n.hntram/" target="_blank" rel="noreferrer" class="hero-social-btn hsb-instagram" aria-label="Instagram" title="Instagram">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive JEMLABB Dark Sticker Card -->
+        <div class="hero-stage-wrap reveal-hero" style="--delay: 0.16s">
+          <div class="hero-stage" id="heroStage">
+            <div class="stage-bar">
+              <div class="stage-dots" aria-hidden="true">
+                <span class="dot-red"></span>
+                <span class="dot-yellow"></span>
+                <span class="dot-green"></span>
+                <span class="dot-blue"></span>
+              </div>
+              <span class="stage-filename stage-jemlabb">JEMLABB</span>
+              <span class="stage-spacer" aria-hidden="true"></span>
+            </div>
+
+            <!-- Interactive Draggable Die-Cut Stickers (4 Corners) -->
+            <div class="sticker draggable s-cbadge" data-rot="-6" style="top: 56px; left: 24px;" title="Drag me!">
+              <svg viewBox="0 0 42 26" width="38" height="23" fill="none" aria-hidden="true">
+                <path d="M5 19.5 C6.3 15 8.1 11.2 9.2 11.2 C10.2 11.2 9.7 15.8 9.5 18.8 C10.8 14.8 13.2 11.2 14.8 11.2 C16.1 11.2 15.7 16.7 17.1 18.6 C18.5 20.3 20.8 17.6 22.4 13.4 C23.8 9.7 24.8 6.4 25.2 5 C24.4 8.7 23.1 14.4 23.3 17.8 C23.5 19.8 25.3 20 27.4 18.4"
+                      stroke="#202124" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M20.2 10.4 C22.8 9.7 25.8 9.4 28.4 9.8" stroke="#202124" stroke-width="2.1" stroke-linecap="round"/>
+                <path d="M6.8 23.4 Q16.5 21.8 26.8 22.8" stroke="#E85D88" stroke-width="1.9" stroke-linecap="round"/>
+                <circle cx="32.5" cy="7.5" r="2.1" fill="#E85D88"/>
+              </svg>
+            </div>
+
+            <div class="sticker draggable s-devfest" data-rot="6" style="top: 56px; right: 24px;" title="Drag me!">
+              <span>{ Build }</span>
+            </div>
+
+            <div class="stage-code-card" id="stageCodeCard">
+              <div class="code-line typed-code-line" style="--line-delay: 0.12s"><span class="c-purple">const</span> <span class="c-blue">clara</span> <span class="c-muted">=</span> <span class="c-yellow">{</span></div>
+              <div class="code-line indent typed-code-line" style="--line-delay: 0.28s"><span class="c-light">focus:</span> <span class="c-green">'Applied AI'</span>,</div>
+              <div class="code-line indent typed-code-line" style="--line-delay: 0.44s"><span class="c-light">build:</span> <span class="c-blue">['Web', 'Apps',</span></div>
+              <div class="code-line indent-2 typed-code-line" style="--line-delay: 0.58s"><span class="c-blue">'Games', 'Sim']</span>,</div>
+              <div class="code-line indent typed-code-line" style="--line-delay: 0.72s"><span class="c-light">curiosity:</span> <span class="c-yellow">Infinity</span></div>
+              <div class="code-line typed-code-line" style="--line-delay: 0.86s"><span class="c-yellow">}</span><span class="c-muted">;</span><span class="code-blink" aria-hidden="true">_</span></div>
+            </div>
+
+            <div class="sticker draggable s-hcmc" data-rot="-5" style="bottom: 22px; left: 22px;" title="Drag me!">
+              <span class="s-pin-dark">&bull;</span> HCMC 2026
+            </div>
+
+            <div class="sticker draggable s-start" data-rot="5" style="bottom: 22px; right: 22px;" title="Drag me!">
+              <span>idea &rarr; build()</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4-PILL GOOGLE DOMAIN BAR (Clickable Project Shortcuts) ================= -->
+    <div class="domain-ribbon" aria-label="Core Focus Areas">
+      <div class="container domain-ribbon-inner">
+        <button type="button" class="domain-pill dp-blue" data-jump-filter="ai" data-i18n="hero.chip1">AI &amp; ML</button>
+        <button type="button" class="domain-pill dp-yellow" data-jump-filter="game" data-i18n="hero.chip2">Game Dev</button>
+        <button type="button" class="domain-pill dp-green" data-jump-filter="web" data-i18n="hero.chip3">Web &amp; App</button>
+        <button type="button" class="domain-pill dp-pink" data-jump-filter="sim" data-i18n="hero.chip4">Simulation</button>
+      </div>
+    </div>
+    </div><!-- /.hero-viewport -->
+
+    <!-- ================= MAIN CONTENT (Blurred on Load -> Reveals on Scroll) ================= -->
+    <div class="main-content-reveal" id="mainContentReveal">
+
+    <!-- ================= 2. ABOUT SECTION ================= -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text reveal-up">
+            <span class="eyebrow-sticker eyebrow-yellow" data-i18n="about.eyebrow">{ About Me }</span>
+            <h2 class="section-title title-white" data-i18n="about.title">A little about me.</h2>
+            <p data-i18n-html="about.p1">
+              I'm <strong>Clara Nguyen (Ngoc Tram)</strong>, with a background in Machine Learning &amp; Applications at <strong>HUTECH University</strong>.
+            </p>
+            <p data-i18n="about.p2">
+              I've worked on computer vision, medical AI, game development and UAV simulation. I'm interested in integrating AI into practical software applications.
+            </p>
+            <p data-i18n-html="about.p3">
+              I also create educational tech content on YouTube through <strong>Girl Kỹ Thuật</strong>.
+            </p>
+          </div>
+
+          <div class="about-badge-col reveal-up" style="--delay: 0.12s">
+            <span class="avatar-top-label">CLARA NGUYEN</span>
+            <div class="gdg-avatar-badge">
+              <!-- Subtle dashed orbit ring matching mockup -->
+              <svg class="dashed-orbit" viewBox="0 0 240 240" fill="none" aria-hidden="true">
+                <circle cx="120" cy="120" r="110" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="1.6" stroke-dasharray="3 8"/>
+              </svg>
+
+              <div class="avatar-inner">
+                <img src="assets/avatar.jpg" alt="Clara Nguyen (Ngoc Tram)" class="avatar-photo" loading="lazy" />
+              </div>
+
+              <span class="badge-crest" aria-hidden="true">AI+</span>
+            </div>
+
+            <!-- 4 Crisp Official-Style Social Icons: GitHub, LinkedIn, YouTube (Girl Kỹ Thuật), Email -->
+            <div class="social-links" aria-label="Social Links">
+              <a href="https://github.com/NgocTramNguyen24" target="_blank" rel="noreferrer" class="social-circle sc-github" aria-label="GitHub" title="GitHub">
+                <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M12 2C6.475 2 2 6.475 2 12a9.994 9.994 0 0 0 6.838 9.488c.5.087.687-.213.687-.476 0-.237-.013-1.024-.013-1.862-2.512.463-3.162-.612-3.362-1.175-.113-.288-.6-1.175-1.025-1.413-.35-.187-.85-.65-.013-.662.788-.013 1.35.725 1.538 1.025.9 1.512 2.338 1.087 2.912.825.088-.65.35-1.087.638-1.337-2.225-.25-4.55-1.113-4.55-4.938 0-1.088.387-1.987 1.025-2.688-.1-.25-.45-1.275.1-2.65 0 0 .837-.262 2.75 1.026a9.28 9.28 0 0 1 2.5-.338c.85 0 1.7.112 2.5.337 1.912-1.3 2.75-1.024 2.75-1.024.55 1.375.2 2.4.1 2.65.637.7 1.025 1.587 1.025 2.687 0 3.838-2.337 4.688-4.562 4.938.362.312.675.912.675 1.85 0 1.337-.013 2.412-.013 2.75 0 .262.188.574.688.474A10.016 10.016 0 0 0 22 12c0-5.525-4.475-10-10-10Z"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/ngoctramnguyenhoang/" target="_blank" rel="noreferrer" class="social-circle sc-linkedin" aria-label="LinkedIn" title="LinkedIn">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M6.94 5a2 2 0 1 1-4-.002 2 2 0 0 1 4 .002ZM7 8.48H3V21h4V8.48Zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-4 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.72-2.91l.04-1.68Z"/></svg>
+              </a>
+              <a href="https://www.youtube.com/@jemlabb" target="_blank" rel="noreferrer" class="social-circle sc-youtube" aria-label="YouTube — Girl Kỹ Thuật" title="YouTube — Girl Kỹ Thuật">
+                <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814ZM9.545 15.568V8.432L15.818 12l-6.273 3.568Z"/></svg>
+              </a>
+              <a href="#contact" class="social-circle sc-email" aria-label="Email" title="Email">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2.5"/><path d="m22 7-10 6L2 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Outside of Work Sticker Card -->
+        <div class="hobbies-card reveal-up" style="--delay: 0.16s">
+          <h3 class="hobbies-title" data-i18n="about.hobbiesTitle">Outside of work, you can find me...</h3>
+
+          <div class="hobbies-grid">
+            <!-- 1. Working at cafés -->
+            <div class="hobby-item">
+              <div class="hobby-sticker hs-yellow" style="--tilt: -3deg">
+                <svg viewBox="0 0 36 36" width="38" height="38" fill="none" stroke="#202124" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 15h14v7a6 6 0 0 1-6 6h-2a6 6 0 0 1-6-6v-7Z" fill="#FFFFFF"/>
+                  <path d="M23 17h3a3 3 0 0 1 0 6h-3"/>
+                  <line x1="7" y1="30" x2="25" y2="30"/>
+                  <path d="M13 11c0-1.6 1.2-2.2 1.2-3.8"/>
+                  <path d="M18 11c0-1.6 1.2-2.2 1.2-3.8"/>
+                </svg>
+              </div>
+              <span class="hobby-label" data-i18n="about.h1">Working at cafés</span>
+            </div>
+
+            <!-- 2. At the gym -->
+            <div class="hobby-item">
+              <div class="hobby-sticker hs-green" style="--tilt: 3deg">
+                <svg viewBox="0 0 36 36" width="38" height="38" fill="none" stroke="#202124" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <g transform="rotate(-32 18 18)">
+                    <rect x="6" y="13" width="4" height="10" rx="1.5" fill="#FFFFFF"/>
+                    <rect x="10" y="10.5" width="3.5" height="15" rx="1.5" fill="#34A853"/>
+                    <line x1="13.5" y1="18" x2="22.5" y2="18" stroke-width="2.6"/>
+                    <rect x="22.5" y="10.5" width="3.5" height="15" rx="1.5" fill="#34A853"/>
+                    <rect x="26" y="13" width="4" height="10" rx="1.5" fill="#FFFFFF"/>
+                  </g>
+                </svg>
+              </div>
+              <span class="hobby-label" data-i18n="about.h2">At the gym</span>
+            </div>
+
+            <!-- 3. VALORANT Bronze lobby (Authentic Crisp VALORANT V Emblem + Bronze Gem!) -->
+            <div class="hobby-item">
+              <div class="hobby-sticker hs-pink" style="--tilt: -2.5deg">
+                <svg viewBox="0 0 36 36" width="38" height="38" fill="none">
+                  <!-- Crisp authentic VALORANT twin geometric blades -->
+                  <path d="M6 10.5 L6 17.5 L15.4 28.2 L20.8 28.2 L6 10.5 Z" fill="#FF4655" stroke="#202124" stroke-width="1.8" stroke-linejoin="round"/>
+                  <path d="M30 10.5 L30 17.5 L24.2 24.1 L19.2 24.1 L30 10.5 Z" fill="#202124" stroke="#202124" stroke-width="1.6" stroke-linejoin="round"/>
+                  <!-- Tiny Bronze rank diamond accent -->
+                  <polygon points="18,6 21.5,9.5 18,13 14.5,9.5" fill="#CD7F32" stroke="#202124" stroke-width="1.5" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <span class="hobby-label" data-i18n="about.h3">VALORANT Bronze lobby</span>
+            </div>
+
+            <!-- 4. Creating content (Crisp Clapperboard + Play) -->
+            <div class="hobby-item">
+              <div class="hobby-sticker hs-blue" style="--tilt: 3deg">
+                <svg viewBox="0 0 36 36" width="38" height="38" fill="none" stroke="#202124" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="6" y="14" width="24" height="15" rx="3" fill="#FFFFFF"/>
+                  <path d="M6 14 L29 10 L28 6.5 C27.8 5.6 26.9 5 26 5.2 L5.8 9.2 C4.9 9.4 4.3 10.3 4.5 11.2 L5.2 14 Z" fill="#4285F4"/>
+                  <line x1="12" y1="8.1" x2="14.5" y2="12.4"/>
+                  <line x1="19" y1="6.7" x2="21.5" y2="11"/>
+                  <polygon points="16,18.2 22.2,21.5 16,24.8" fill="#EA4335" stroke="#202124" stroke-width="1.7" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <span class="hobby-label" data-i18n="about.h4">Creating content</span>
+            </div>
+
+            <!-- 5. Photos in green spaces (Crisp Camera + Leaf) -->
+            <div class="hobby-item">
+              <div class="hobby-sticker hs-aqua" style="--tilt: -3deg">
+                <svg viewBox="0 0 36 36" width="38" height="38" fill="none" stroke="#202124" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 14.5 C6 13.1 7.1 12 8.5 12 H11.5 L13.4 9.5 H20.6 L22.5 12 H25.5 C26.9 12 28 13.1 28 14.5 V26 C28 27.4 26.9 28.5 25.5 28.5 H8.5 C7.1 28.5 6 27.4 6 26 Z" fill="#FFFFFF"/>
+                  <circle cx="17" cy="20.2" r="4.6" fill="#C3ECF6"/>
+                  <circle cx="17" cy="20.2" r="1.6" fill="#202124" stroke="none"/>
+                  <!-- Little green leaf -->
+                  <path d="M25.5 12.2 C25.5 7.8 29 5.5 32 6 C32 9.5 29.8 12.6 25.5 12.2 Z" fill="#34A853"/>
+                </svg>
+              </div>
+              <span class="hobby-label" data-i18n="about.h5">Photos in green spaces</span>
+            </div>
+
+            <!-- 6. Phuong Nam Bookstore (Crisp Open Book + Red Ribbon Bookmark) -->
+            <div class="hobby-item">
+              <div class="hobby-sticker hs-lavender" style="--tilt: 2.5deg">
+                <svg viewBox="0 0 36 36" width="38" height="38" fill="none" stroke="#202124" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 11 C15 9.2 10.5 9 6.5 10.2 V26.8 C10.5 25.6 15 25.8 18 27.8 C21 25.8 25.5 25.6 29.5 26.8 V10.2 C25.5 9 21 9.2 18 11 Z" fill="#FFFFFF"/>
+                  <line x1="18" y1="11" x2="18" y2="27.8"/>
+                  <line x1="10" y1="15.5" x2="14.5" y2="15.5"/>
+                  <line x1="10" y1="19.5" x2="14.5" y2="19.5"/>
+                  <!-- Red bookmark ribbon -->
+                  <path d="M22.2 9.8 V19.5 L24.6 17.5 L27 19.5 V9.8 Z" fill="#EA4335"/>
+                </svg>
+              </div>
+              <span class="hobby-label" data-i18n="about.h6">Phuong Nam Bookstore</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. SKILLS SECTION (4 Structured Domain Cards) ================= -->
+    <section class="skills-section" id="skills">
+      <div class="container">
+        <div class="section-header-center reveal-up">
+          <span class="eyebrow-sticker eyebrow-mint" data-i18n="skills.eyebrowLeft">&lt; Core Capabilities &gt;</span>
+          <h2 class="section-title" data-i18n="skills.titleLeft">Skills &amp; Specializations</h2>
+          <p class="section-lead" data-i18n="skills.lead">Connecting Applied AI research, software engineering, real-time simulations, and technical storytelling.</p>
+        </div>
+
+        <div class="skill-cards-2x2">
+          <!-- /01 AI & Machine Learning -->
+          <article class="skill-detail-card sdc-blue reveal-up" style="--delay: 0.04s">
+            <div class="sdc-top">
+              <div class="sdc-icon si-sky">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/>
+                  <path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/>
+                  <path d="M12 5v13"/>
+                  <path d="M15 9h2M15 13h3"/>
+                </svg>
+              </div>
+              <span class="sdc-num">/ 01</span>
+            </div>
+
+            <h3 data-i18n="skills.c1Title">AI &amp; Machine Learning</h3>
+            <span class="sdc-label" data-i18n="skills.coreLabel">CORE SKILLS</span>
+            <ul class="sdc-list">
+              <li data-i18n="skills.c1s1">Computer Vision</li>
+              <li data-i18n="skills.c1s2">Deep Learning</li>
+              <li data-i18n="skills.c1s3">Data Preparation</li>
+              <li data-i18n="skills.c1s4">Model Training &amp; Evaluation</li>
+              <li data-i18n="skills.c1s5">AI Integration</li>
+            </ul>
+
+            <div class="sdc-divider"></div>
+            <span class="sdc-label">TOOLBOX</span>
+            <div class="sdc-tags">
+              <span>PyTorch</span>
+              <span>TensorFlow</span>
+              <span>OpenCV</span>
+              <span>YOLO</span>
+              <span>Jupyter</span>
+              <span>Hugging Face</span>
+              <span>Google Colab</span>
+              <span>Google AI</span>
+            </div>
+          </article>
+
+          <!-- /02 Software Engineering -->
+          <article class="skill-detail-card sdc-yellow reveal-up" style="--delay: 0.1s">
+            <div class="sdc-top">
+              <div class="sdc-icon si-butter">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"/>
+                  <polyline points="8 6 2 12 8 18"/>
+                  <line x1="14" y1="4" x2="10" y2="20"/>
+                </svg>
+              </div>
+              <span class="sdc-num">/ 02</span>
+            </div>
+
+            <h3 data-i18n="skills.c2Title">Software Engineering</h3>
+            <span class="sdc-label" data-i18n="skills.coreLabel">CORE SKILLS</span>
+            <ul class="sdc-list">
+              <li data-i18n="skills.c2s1">Web &amp; App Development</li>
+              <li data-i18n="skills.c2s2">API Integration</li>
+              <li data-i18n="skills.c2s3">System Integration</li>
+              <li data-i18n="skills.c2s4">Debugging &amp; Testing</li>
+              <li data-i18n="skills.c2s5">Application Deployment</li>
+            </ul>
+
+            <div class="sdc-divider"></div>
+            <span class="sdc-label">TOOLBOX</span>
+            <div class="sdc-tags">
+              <span>Git</span>
+              <span>GitHub</span>
+              <span>VS Code</span>
+              <span>Antigravity</span>
+              <span>Postman</span>
+              <span>Figma</span>
+              <span>Render</span>
+              <span>Codex</span>
+            </div>
+          </article>
+
+          <!-- /03 Game & Simulation -->
+          <article class="skill-detail-card sdc-green reveal-up" style="--delay: 0.16s">
+            <div class="sdc-top">
+              <div class="sdc-icon si-mint">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="6" width="20" height="12" rx="4"/>
+                  <path d="M6 12h4M8 10v4"/>
+                  <circle cx="15.5" cy="11" r="0.8" fill="currentColor"/>
+                  <circle cx="17.5" cy="13" r="0.8" fill="currentColor"/>
+                </svg>
+              </div>
+              <span class="sdc-num">/ 03</span>
+            </div>
+
+            <h3 data-i18n="skills.c3Title">Game &amp; Simulation</h3>
+            <span class="sdc-label" data-i18n="skills.coreLabel">CORE SKILLS</span>
+            <ul class="sdc-list">
+              <li data-i18n="skills.c3s1">Game Development</li>
+              <li data-i18n="skills.c3s2">Real-time Simulation</li>
+              <li data-i18n="skills.c3s3">Flight Control Systems</li>
+              <li data-i18n="skills.c3s4">Interactive UI / HUD</li>
+              <li data-i18n="skills.c3s5">Performance Optimization</li>
+            </ul>
+
+            <div class="sdc-divider"></div>
+            <span class="sdc-label">TOOLBOX</span>
+            <div class="sdc-tags">
+              <span>Unity</span>
+              <span>Unity Profiler</span>
+              <span>WebGL</span>
+              <span>Visual Studio</span>
+              <span>Blender</span>
+              <span>Raspberry Pi</span>
+            </div>
+          </article>
+
+          <!-- /04 Prototyping & Communication -->
+          <article class="skill-detail-card sdc-red reveal-up" style="--delay: 0.22s">
+            <div class="sdc-top">
+              <div class="sdc-icon si-blush">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 18h6"/>
+                  <path d="M10 22h4"/>
+                  <path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2Z"/>
+                </svg>
+              </div>
+              <span class="sdc-num">/ 04</span>
+            </div>
+
+            <h3 data-i18n="skills.c4Title">Prototyping &amp; Communication</h3>
+            <span class="sdc-label" data-i18n="skills.coreLabel">CORE SKILLS</span>
+            <ul class="sdc-list">
+              <li data-i18n="skills.c4s1">FPV &amp; Robotics Prototyping</li>
+              <li data-i18n="skills.c4s2">Technical Storytelling</li>
+              <li data-i18n="skills.c4s3">Content Creation</li>
+              <li data-i18n="skills.c4s4">Public Speaking</li>
+              <li data-i18n="skills.c4s5">Event Moderation</li>
+            </ul>
+
+            <div class="sdc-divider"></div>
+            <span class="sdc-label">TOOLBOX</span>
+            <div class="sdc-tags">
+              <span>Arduino IDE</span>
+              <span>Betaflight</span>
+              <span>HeyGen</span>
+              <span>Canva</span>
+              <span>CapCut</span>
+              <span>OBS Studio</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3B. MY ENGINEERING TOOLBOX SECTION ================= -->
+    <section class="toolbox-section" id="toolbox">
+      <div class="container">
+        <div class="toolbox-panel reveal-up">
+          <div class="toolbox-header">
+            <div>
+              <span class="eyebrow-sticker eyebrow-sky" data-i18n="toolbox.eyebrow">[ Engineering Toolbox ]</span>
+              <h2 class="toolbox-title" data-i18n="toolbox.title">My Engineering Toolbox</h2>
+              <p class="toolbox-sub" data-i18n="toolbox.sub">Applied AI stacks, software tools, simulation engines, and creator workflows I use every day.</p>
+            </div>
+
+            <!-- Interactive Category Filter Pills -->
+            <div class="toolbox-filters" role="tablist" aria-label="Filter toolbox by category">
+              <button type="button" class="tb-filter active" data-tb-filter="all" data-i18n="toolbox.fAll">All (25)</button>
+              <button type="button" class="tb-filter" data-tb-filter="ai" data-i18n="toolbox.fAi">Applied AI</button>
+              <button type="button" class="tb-filter" data-tb-filter="dev" data-i18n="toolbox.fDev">Dev &amp; Cloud</button>
+              <button type="button" class="tb-filter" data-tb-filter="game" data-i18n="toolbox.fGame">Game &amp; HW</button>
+              <button type="button" class="tb-filter" data-tb-filter="creator" data-i18n="toolbox.fCreator">Creator</button>
+            </div>
+          </div>
+
+          <div class="toolbox-grid" id="toolboxGrid">
+            <!-- Populated with 25 crisp custom multi-color vector brand icons via JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. BACKGROUND SECTION (Education, Experience & Achievements) ================= -->
+    <section class="background-section" id="background">
+      <div class="container">
+        <!-- Part A: Education & Experience -->
+        <div class="bg-block">
+          <div class="bg-header reveal-up">
+            <span class="eyebrow-sticker eyebrow-yellow" data-i18n="bg.eyebrow">{ Background }</span>
+            <h2 class="section-title" data-i18n="bg.title">Education &amp; Experience</h2>
+          </div>
+
+          <div class="bg-two-col">
+            <!-- Left Card: EDUCATION (HUTECH University + GPA 3.4/4.0) -->
+            <article class="bg-card bgc-blue reveal-up" style="--delay: 0.05s">
+              <div class="bg-card-top">
+                <div class="bg-card-kicker">
+                  <span class="bg-icon bi-blue" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                      <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                    </svg>
+                  </span>
+                  <span class="bg-kicker-text" data-i18n="bg.eduLabel">EDUCATION</span>
+                </div>
+                <span class="gpa-pill" data-i18n="bg.gpaBadge">GPA 3.4 / 4.0</span>
+              </div>
+
+              <h3 data-i18n="bg.eduSchool">HUTECH University</h3>
+              <p class="bg-role" data-i18n="bg.eduMajor">Machine Learning &amp; Applications</p>
+              <p class="bg-meta" data-i18n="bg.eduMeta">Ho Chi Minh City, Vietnam &middot; Graduation GPA: 3.4 / 4.0</p>
+
+              <div class="bg-divider"></div>
+
+              <span class="bg-sub-label" data-i18n="bg.eduFocusLabel">Academic focus</span>
+              <div class="bg-pills bp-blue">
+                <span>Machine Learning</span>
+                <span>Deep Learning</span>
+                <span>Computer Vision</span>
+                <span>Software Development</span>
+              </div>
+            </article>
+
+            <!-- Right Card: EXPERIENCE (Saolatek) -->
+            <article class="bg-card bgc-green reveal-up" style="--delay: 0.12s">
+              <div class="bg-card-top">
+                <div class="bg-card-kicker">
+                  <span class="bg-icon bi-green" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="2" y="7" width="20" height="14" rx="2"/>
+                      <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/>
+                      <path d="M2 13h20"/>
+                    </svg>
+                  </span>
+                  <span class="bg-kicker-text" data-i18n="bg.expLabel">EXPERIENCE</span>
+                </div>
+                <span class="bg-period-pill" data-i18n="bg.expPeriod">2026 &mdash; Present</span>
+              </div>
+
+              <h3>Saolatek</h3>
+              <p class="bg-role" data-i18n="bg.expRole">UAV Simulation Development</p>
+              <p class="bg-meta" data-i18n="bg.expMeta">2026 &mdash; Present &middot; Ho Chi Minh City, Vietnam</p>
+
+              <div class="bg-divider"></div>
+
+              <span class="bg-sub-label" data-i18n="bg.expAreasLabel">Areas of work</span>
+              <div class="bg-pills bp-green">
+                <span>Drone Simulator</span>
+                <span>Unity Development</span>
+                <span>UAV Technology</span>
+                <span>Technical Communication</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Part B: Achievements (Beyond the classroom.) -->
+        <div class="ach-block">
+          <div class="bg-header reveal-up">
+            <span class="eyebrow-sticker eyebrow-blush" data-i18n="ach.eyebrow">{ Achievements }</span>
+            <h2 class="section-title" data-i18n="ach.title">Beyond the classroom.</h2>
+          </div>
+
+          <div class="ach-list">
+            <article class="ach-row reveal-up" style="--delay: 0.04s">
+              <div class="ach-left">
+                <span class="ach-icon ai-yellow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+                </span>
+                <div class="ach-info">
+                  <h3 data-i18n="ach.a1Title">Outstanding Student</h3>
+                  <p data-i18n="ach.a1Sub">Sinh viên tiêu biểu</p>
+                </div>
+              </div>
+              <span class="ach-year">2023&ndash;2025</span>
+            </article>
+
+            <article class="ach-row reveal-up" style="--delay: 0.08s">
+              <div class="ach-left">
+                <span class="ach-icon ai-blue" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+                </span>
+                <div class="ach-info">
+                  <h3>Top 50 &mdash; IT Got Talent</h3>
+                  <p data-i18n="ach.a2Sub">Technology Competition</p>
+                </div>
+              </div>
+              <span class="ach-year">2025</span>
+            </article>
+
+            <article class="ach-row reveal-up" style="--delay: 0.12s">
+              <div class="ach-left">
+                <span class="ach-icon ai-green" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+                </span>
+                <div class="ach-info">
+                  <h3>Top 10 &mdash; GenZ&rsquo;s Thinking</h3>
+                  <p data-i18n="ach.a3Sub">Student Competition</p>
+                </div>
+              </div>
+              <span class="ach-year">2024</span>
+            </article>
+
+            <article class="ach-row reveal-up" style="--delay: 0.16s">
+              <div class="ach-left">
+                <span class="ach-icon ai-pink" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+                </span>
+                <div class="ach-info">
+                  <h3>Top 20 &mdash; HUTECH&rsquo;s Net Cracking</h3>
+                  <p data-i18n="ach.a4Sub">Technical Competition</p>
+                </div>
+              </div>
+              <span class="ach-year">2024</span>
+            </article>
+
+            <article class="ach-row reveal-up" style="--delay: 0.2s">
+              <div class="ach-left">
+                <span class="ach-icon ai-aqua" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </span>
+                <div class="ach-info">
+                  <h3 data-i18n="ach.a5Title">Founder &mdash; Game Development Club</h3>
+                  <p data-i18n="ach.a5Sub">HUTECH Faculty of IT</p>
+                </div>
+              </div>
+              <span class="ach-year" data-i18n="ach.a5Year">Community</span>
+            </article>
+
+            <article class="ach-row reveal-up" style="--delay: 0.24s">
+              <div class="ach-left">
+                <span class="ach-icon ai-lavender" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                </span>
+                <div class="ach-info">
+                  <h3>GameDev Mentorship</h3>
+                  <p data-i18n="ach.a6Sub">Professional Development</p>
+                </div>
+              </div>
+              <span class="ach-year">2025</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. PROJECTS SECTION ================= -->
+    <section class="projects-section" id="projects">
+      <div class="container">
+        <div class="section-header-center reveal-up">
+          <span class="eyebrow-sticker eyebrow-blush" data-i18n="projects.eyebrow">&lt; Featured Work &gt;</span>
+          <h2 class="section-title title-white" data-i18n="projects.title">Selected Projects</h2>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-tab active" data-filter="all" data-color="#4285F4" role="tab" aria-selected="true" data-i18n="projects.tabAll">All</button>
+            <button class="filter-tab" data-filter="ai" data-color="#4285F4" role="tab" aria-selected="false" data-i18n="hero.chip1">AI &amp; ML</button>
+            <button class="filter-tab" data-filter="game" data-color="#34A853" role="tab" aria-selected="false" data-i18n="hero.chip2">Game Dev</button>
+            <button class="filter-tab" data-filter="web" data-color="#F9AB00" role="tab" aria-selected="false" data-i18n="hero.chip3">Web &amp; App</button>
+            <button class="filter-tab" data-filter="sim" data-color="#EA4335" role="tab" aria-selected="false" data-i18n="hero.chip4">Simulation</button>
+            <span class="filter-indicator" id="filterIndicator" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+
+        <div class="projects-footer reveal-up">
+          <button class="btn btn-google-blue" id="toggleMoreProjects" data-i18n="projects.showMore">Show More Projects</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. CONTACT SECTION ================= -->
+    <section class="contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal-up">
+          <span class="eyebrow-sticker eyebrow-yellow" data-i18n="contact.eyebrow">[ Say Hello ]</span>
+          <h2 class="section-title title-white contact-heading" data-i18n="contact.title">Let's connect!</h2>
+          <p class="contact-lead" data-i18n="contact.lead">
+            Open to career opportunities, collaborations and conversations about technology.
+          </p>
+
+          <!-- 2x2 Social & Contact Link Grid -->
+          <div class="contact-tiles-2x2">
+            <button type="button" id="contactEmail" class="contact-tile" data-copy="nguyentram.dev@gmail.com" title="Click to copy email">
+              <span class="ct-left">
+                <span class="contact-icon ci-red" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2.5"/><path d="m22 7-10 6L2 7"/></svg>
+                </span>
+                <span class="ct-label">Email</span>
+              </span>
+              <span class="ct-arrow" aria-hidden="true">&nearr;</span>
+            </button>
+
+            <a href="https://www.linkedin.com/in/ngoctramnguyenhoang/" target="_blank" rel="noreferrer" class="contact-tile">
+              <span class="ct-left">
+                <span class="contact-icon ci-green" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor"><path d="M6.94 5a2 2 0 1 1-4-.002 2 2 0 0 1 4 .002ZM7 8.48H3V21h4V8.48Zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-4 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.72-2.91l.04-1.68Z"/></svg>
+                </span>
+                <span class="ct-label">LinkedIn</span>
+              </span>
+              <span class="ct-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+
+            <a href="https://github.com/NgocTramNguyen24" target="_blank" rel="noreferrer" class="contact-tile">
+              <span class="ct-left">
+                <span class="contact-icon ci-yellow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2C6.475 2 2 6.475 2 12a9.994 9.994 0 0 0 6.838 9.488c.5.087.687-.213.687-.476 0-.237-.013-1.024-.013-1.862-2.512.463-3.162-.612-3.362-1.175-.113-.288-.6-1.175-1.025-1.413-.35-.187-.85-.65-.013-.662.788-.013 1.35.725 1.538 1.025.9 1.512 2.338 1.087 2.912.825.088-.65.35-1.087.638-1.337-2.225-.25-4.55-1.113-4.55-4.938 0-1.088.387-1.987 1.025-2.688-.1-.25-.45-1.275.1-2.65 0 0 .837-.262 2.75 1.026a9.28 9.28 0 0 1 2.5-.338c.85 0 1.7.112 2.5.337 1.912-1.3 2.75-1.024 2.75-1.024.55 1.375.2 2.4.1 2.65.637.7 1.025 1.587 1.025 2.687 0 3.838-2.337 4.688-4.562 4.938.362.312.675.912.675 1.85 0 1.337-.013 2.412-.013 2.75 0 .262.188.574.688.474A10.016 10.016 0 0 0 22 12c0-5.525-4.475-10-10-10Z"/></svg>
+                </span>
+                <span class="ct-label">GitHub</span>
+              </span>
+              <span class="ct-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+
+            <a href="https://www.youtube.com/@jemlabb" target="_blank" rel="noreferrer" class="contact-tile">
+              <span class="ct-left">
+                <span class="contact-icon ci-sky" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814ZM9.545 15.568V8.432L15.818 12l-6.273 3.568Z"/></svg>
+                </span>
+                <span class="ct-label">YouTube</span>
+              </span>
+              <span class="ct-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+          </div>
+
+          <div class="map-card" aria-label="Ho Chi Minh City location map">
+            <svg viewBox="0 0 420 146" fill="none" xmlns="http://www.w3.org/2000/svg" class="map-svg">
+              <rect width="420" height="146" class="map-land"/>
+              <rect x="20" y="16" width="88" height="38" rx="10" class="map-park"/>
+              <rect x="302" y="16" width="96" height="38" rx="10" class="map-park"/>
+              <path d="M0 54 H420" class="map-road-lg"/>
+              <path d="M148 0 V146" class="map-road-lg"/>
+              <path d="M276 0 V146" class="map-road-sm"/>
+              <path d="M0 100 C92 88 188 122 288 106 C344 96 382 82 420 88 L420 112 C380 104 340 118 286 126 C188 140 94 110 0 122 Z" class="map-river"/>
+              <path d="M52 54 Q188 94 310 42" stroke="#4285F4" stroke-width="2.6" stroke-dasharray="6 5"/>
+              <circle cx="206" cy="70" r="22" fill="#EA4335" opacity="0.22" class="map-pulse"/>
+              <path d="M206 38 C196.2 38 188.5 45.8 188.5 55.5 C188.5 68 206 83 206 83 C206 83 223.5 68 223.5 55.5 C223.5 45.8 215.8 38 206 38 Z" fill="#EA4335" stroke="#202124" stroke-width="2"/>
+              <circle cx="206" cy="55.5" r="5.2" fill="#FFFFFF"/>
+            </svg>
+            <span class="map-badge" data-i18n="contact.mapBadge">Ho Chi Minh City, Vietnam</span>
+          </div>
+        </div>
+
+        <div class="contact-card reveal-up" style="--delay: 0.12s">
+          <div class="google-stripe" aria-hidden="true">
+            <span style="background:#4285F4"></span>
+            <span style="background:#EA4335"></span>
+            <span style="background:#FBBC04"></span>
+            <span style="background:#34A853"></span>
+          </div>
+          <h3 class="contact-card-title" data-i18n="contact.cardTitle">Drop me a message.</h3>
+
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-group">
+              <label for="nameInput" class="sr-only">Your Name</label>
+              <input type="text" id="nameInput" name="name" placeholder="Your name" data-i18n-placeholder="contact.phName" required />
+            </div>
+
+            <div class="form-group">
+              <label for="emailInput" class="sr-only">Email</label>
+              <input type="email" id="emailInput" name="email" placeholder="Email" data-i18n-placeholder="contact.phEmail" required />
+            </div>
+
+            <div class="form-group">
+              <label for="subjectInput" class="sr-only">Subject</label>
+              <input type="text" id="subjectInput" name="subject" placeholder="Subject" data-i18n-placeholder="contact.phSubject" required />
+            </div>
+
+            <div class="form-group">
+              <label for="messageInput" class="sr-only">Your message</label>
+              <textarea id="messageInput" name="message" rows="4" placeholder="Your message..." data-i18n-placeholder="contact.phMessage" required></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-yellow-send">
+                <span class="btn-label" data-i18n="contact.sendBtn">Open email draft</span>
+                <span class="send-arrow" aria-hidden="true">&nearr;</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+    </div><!-- /.main-content-reveal -->
+  </main>
+
+  <!-- Bottom Feathered Blur-Gradient Veil (Active at Top -> Dissolves on Scroll) -->
+  <div class="scroll-blur-veil" id="scrollBlurVeil" aria-hidden="false">
+    <button type="button" class="scroll-cue-pill" id="scrollCueBtn">
+      <span data-i18n="hero.scrollCue">Scroll to explore</span>
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+    </button>
+  </div>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <!-- 4-Segment Rounded Google Color Bar -->
+      <div class="footer-color-bars" aria-hidden="true">
+        <span style="background:#4285F4"></span>
+        <span style="background:#EA4335"></span>
+        <span style="background:#FBBC04"></span>
+        <span style="background:#34A853"></span>
+      </div>
+
+      <div class="footer-top">
+        <h3 class="footer-name">Clara Nguyen.</h3>
+        <p class="footer-role">Applied AI &amp; Creative Developer</p>
+
+        <div class="footer-socials" aria-label="Footer Social Links">
+          <a href="https://github.com/NgocTramNguyen24" target="_blank" rel="noreferrer" class="footer-social-link fsl-blue" aria-label="GitHub" title="GitHub">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/ngoctramnguyenhoang/" target="_blank" rel="noreferrer" class="footer-social-link fsl-red" aria-label="LinkedIn" title="LinkedIn">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@jemlabb" target="_blank" rel="noreferrer" class="footer-social-link fsl-yellow" aria-label="YouTube — Girl Kỹ Thuật" title="YouTube — Girl Kỹ Thuật">
+            <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg>
+          </a>
+          <a href="#contact" class="footer-social-link fsl-green" aria-label="Email" title="Email">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright" data-i18n="footer.copy">Designed &amp; built by Clara Nguyen &copy; 2026</p>
+        <p class="footer-note" data-i18n="footer.inspired">Design inspired by Google DevFest &amp; Neo-brutalism.</p>
+        <p class="footer-note" data-i18n="footer.disclaimer">An independent personal portfolio, not affiliated with Google.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="detailModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <div class="google-stripe" aria-hidden="true">
+        <span style="background:#4285F4"></span>
+        <span style="background:#EA4335"></span>
+        <span style="background:#FBBC04"></span>
+        <span style="background:#34A853"></span>
+      </div>
+      <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <div class="modal-header">
+        <div class="modal-icon" id="modalIcon"></div>
+        <div>
+          <span class="modal-badge" id="modalBadge">AI &amp; ML</span>
+          <h3 class="modal-title" id="modalTitle">Project Title</h3>
+        </div>
+      </div>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-tags" id="modalTags"></div>
+      <div class="modal-footer">
+        <button class="btn btn-google-blue" id="modalPrimaryBtn" data-i18n="modal.close">Close Preview</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
