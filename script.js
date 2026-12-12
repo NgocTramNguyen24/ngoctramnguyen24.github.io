@@ -591,241 +591,101 @@
   /* ========================================================================
      Aligned 4-Domain Projects (AI & ML, Game Dev, Web & App, Simulation)
      ======================================================================== */
-  const PROJECTS = [
-    {
-      id: 'visionsense-ai',
-      title: 'VisionSense AI',
-      category: 'ai',
-      categoryLabel: { en: 'AI & ML', vi: 'AI & ML' },
-      accent: '#4285F4',
-      pillBg: '#D2E3FC',
-      shortDesc: {
-        en: 'Real-time computer vision analytics & gesture recognition running in the browser.',
-        vi: 'Phân tích thị giác máy tính và nhận diện cử chỉ thời gian thực ngay trên trình duyệt.'
+  const projectStyles = {
+    "ai": {
+      "categoryLabel": {
+        "en": "AI & ML",
+        "vi": "AI & ML"
       },
-      fullDesc: {
-        en: 'Combines lightweight PyTorch/ONNX models with WebGPU inference to detect poses, hand gestures, and live scene metrics with minimal latency and interactive visual overlays.',
-        vi: 'Kết hợp mô hình PyTorch/ONNX gọn nhẹ với suy luận WebGPU để nhận diện dáng người, cử chỉ tay và thống kê khung hình trực tiếp với độ trễ cực thấp.'
-      },
-      tags: ['Python', 'PyTorch', 'OpenCV', 'WebGPU'],
-      gradient: '#4285F4',
-      iconSvg: `<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>`
+      "accent": "#4285F4",
+      "pillBg": "#D2E3FC",
+      "icons": [
+        {
+          "gradient": "#4285F4",
+          "iconSvg": "<svg viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>"
+        },
+        {
+          "gradient": "#1A73E8",
+          "iconSvg": "<svg viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z\"/></svg>"
+        },
+        {
+          "gradient": "#4285F4",
+          "iconSvg": "<svg viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M9 18V5l12-2v13\"/><circle cx=\"6\" cy=\"18\" r=\"3\"/><circle cx=\"18\" cy=\"16\" r=\"3\"/></svg>"
+        }
+      ]
     },
-    {
-      id: 'spark-notes-ai',
-      title: 'Spark Notes AI',
-      category: 'ai',
-      categoryLabel: { en: 'AI & ML', vi: 'AI & ML' },
-      accent: '#4285F4',
-      pillBg: '#D2E3FC',
-      shortDesc: {
-        en: 'Multimodal study & RAG assistant powered by Gemini API for visual concept maps.',
-        vi: 'Trợ lý học tập đa phương thức & RAG dùng Gemini API tạo sơ đồ tư duy trực quan.'
+    "game": {
+      "categoryLabel": {
+        "en": "Game Dev",
+        "vi": "Game Dev"
       },
-      fullDesc: {
-        en: 'Transforms PDFs, lecture notes, and code snippets into interactive flashcards, semantic search clusters, and guided Q&A threads using retrieval-augmented generation.',
-        vi: 'Biến tài liệu PDF, ghi chú bài học và đoạn mã thành thẻ ghi nhớ tương tác, cụm tìm kiếm ngữ nghĩa và hỏi đáp có dẫn chứng bằng kiến trúc RAG.'
-      },
-      tags: ['Gemini API', 'RAG', 'TypeScript', 'React'],
-      gradient: '#1A73E8',
-      iconSvg: `<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z"/></svg>`
+      "accent": "#34A853",
+      "pillBg": "#CEEAD6",
+      "icons": [
+        {
+          "gradient": "#34A853",
+          "iconSvg": "<svg viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"6\" width=\"20\" height=\"12\" rx=\"4\"/><path d=\"M6 12h4M8 10v4\"/><circle cx=\"15.5\" cy=\"11\" r=\"0.8\" fill=\"currentColor\"/><circle cx=\"17.5\" cy=\"13\" r=\"0.8\" fill=\"currentColor\"/></svg>"
+        },
+        {
+          "gradient": "#1E8E3E",
+          "iconSvg": "<svg viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2\"/></svg>"
+        },
+        {
+          "gradient": "#34A853",
+          "iconSvg": "<svg viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 4h16v16H4z\"/><path d=\"M4 10h6v6M14 4v8h6\"/></svg>"
+        }
+      ]
     },
-    {
-      id: 'neon-orbit',
-      title: 'Neon Orbit',
-      category: 'game',
-      categoryLabel: { en: 'Game Dev', vi: 'Game Dev' },
-      accent: '#34A853',
-      pillBg: '#CEEAD6',
-      shortDesc: {
-        en: 'Fast-paced 2D gravity-arcade game with procedural starfields and snappy game feel.',
-        vi: 'Game arcade trọng lực 2D nhịp độ nhanh với bản đồ sinh tự động và hiệu ứng đã tay.'
+    "web": {
+      "categoryLabel": {
+        "en": "Web & App",
+        "vi": "Web & App"
       },
-      fullDesc: {
-        en: 'Built in Unity/C# with custom orbital physics, dynamic difficulty curves, reactive synth audio cues, and particle-rich hit-stop feedback tuned for 60fps play.',
-        vi: 'Xây dựng trên Unity/C# với cơ chế quỹ đạo trọng lực tùy biến, độ khó tự điều chỉnh, âm thanh phản hồi linh hoạt và hiệu ứng hạt mượt mà ở 60fps.'
-      },
-      tags: ['Unity', 'C#', 'Procedural Gen', '2D Physics'],
-      gradient: '#34A853',
-      iconSvg: `<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="4"/><path d="M6 12h4M8 10v4"/><circle cx="15.5" cy="11" r="0.8" fill="currentColor"/><circle cx="17.5" cy="13" r="0.8" fill="currentColor"/></svg>`
+      "accent": "#F9AB00",
+      "pillBg": "#FEEFC3",
+      "icons": [
+        {
+          "gradient": "#F9AB00",
+          "iconSvg": "<svg viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"3\" width=\"16\" height=\"14\" rx=\"3\"/><path d=\"M4 11h16\"/><circle cx=\"8.5\" cy=\"14\" r=\"1\" fill=\"currentColor\"/><circle cx=\"15.5\" cy=\"14\" r=\"1\" fill=\"currentColor\"/><path d=\"m7 21 2-4M17 21l-2-4\"/></svg>"
+        },
+        {
+          "gradient": "#E37400",
+          "iconSvg": "<svg viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"3\"/><circle cx=\"9\" cy=\"9\" r=\"2\"/><path d=\"m21 15-5-5L5 21\"/></svg>"
+        },
+        {
+          "gradient": "#F9AB00",
+          "iconSvg": "<svg viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M3 9h18\"/><path d=\"M9 21V9\"/></svg>"
+        }
+      ]
     },
-    {
-      id: 'echo-quest',
-      title: 'Echo Quest',
-      category: 'game',
-      categoryLabel: { en: 'Game Dev', vi: 'Game Dev' },
-      accent: '#34A853',
-      pillBg: '#CEEAD6',
-      shortDesc: {
-        en: 'Narrative indie adventure featuring adaptive AI companions and branching puzzles.',
-        vi: 'Game phiêu lưu kể chuyện với nhân vật đồng hành AI linh hoạt và câu đố phân nhánh.'
+    "sim": {
+      "categoryLabel": {
+        "en": "Simulation",
+        "vi": "Mô phỏng"
       },
-      fullDesc: {
-        en: 'An experimental game blending classic top-down exploration with LLM-guided NPC memory so characters react organically to choices players make across chapters.',
-        vi: 'Dự án game thử nghiệm kết hợp phiêu lưu góc nhìn từ trên xuống cùng hệ thống trí nhớ NPC ứng dụng LLM giúp nhân vật phản hồi tự nhiên theo lựa chọn của người chơi.'
-      },
-      tags: ['Unity', 'AI NPCs', 'Behavior Trees', 'Game Design'],
-      gradient: '#1E8E3E',
-      iconSvg: `<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>`
-    },
-    {
-      id: 'saigon-pulse',
-      title: 'Saigon Pulse',
-      category: 'web',
-      categoryLabel: { en: 'Web & App', vi: 'Web & App' },
-      accent: '#F9AB00',
-      pillBg: '#FEEFC3',
-      shortDesc: {
-        en: 'Smart Ho Chi Minh City metro & transit companion with offline route explorer.',
-        vi: 'Ứng dụng tra cứu metro & tuyến xe TP.HCM thông minh hỗ trợ xem lộ trình offline.'
-      },
-      fullDesc: {
-        en: 'A Material 3 mobile & web companion helping commuters navigate Ho Chi Minh City metro stations, real-time bus intervals, and cleanest transfer routes.',
-        vi: 'Ứng dụng chuẩn Material 3 giúp người dân TP. Hồ Chí Minh tra cứu ga metro, thời gian xe buýt đến trạm và lộ trình trung chuyển nhanh gọn ngay cả khi ngoại tuyến.'
-      },
-      tags: ['Kotlin', 'Flutter', 'Maps SDK', 'Firebase'],
-      gradient: '#F9AB00',
-      iconSvg: `<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="14" rx="3"/><path d="M4 11h16"/><circle cx="8.5" cy="14" r="1" fill="currentColor"/><circle cx="15.5" cy="14" r="1" fill="currentColor"/><path d="m7 21 2-4M17 21l-2-4"/></svg>`
-    },
-    {
-      id: 'sticker-canvas',
-      title: 'Sticker Canvas',
-      category: 'web',
-      categoryLabel: { en: 'Web & App', vi: 'Web & App' },
-      accent: '#F9AB00',
-      pillBg: '#FEEFC3',
-      shortDesc: {
-        en: 'Collaborative browser whiteboard with die-cut vector stickers and instant export.',
-        vi: 'Bảng trắng trực tuyến cộng tác với bộ sticker vector kéo thả và xuất ảnh nhanh.'
-      },
-      fullDesc: {
-        en: 'An interactive web canvas built for brainstorming and workshops — drop playful vector stickers, sketch ideas in real time, and export crisp SVG/PNG snapshots.',
-        vi: 'Bảng vẽ tương tác trên trình duyệt dành cho workshop và brainstorm nhóm — dán sticker vector sinh động, phác thảo trực tiếp và xuất file SVG/PNG sắc nét.'
-      },
-      tags: ['TypeScript', 'HTML5 Canvas', 'SVG', 'Firebase'],
-      gradient: '#E37400',
-      iconSvg: `<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>`
-    },
-    {
-      id: 'crowdflow-sim',
-      title: 'CrowdFlow Sim',
-      category: 'sim',
-      categoryLabel: { en: 'Simulation', vi: 'Mô phỏng' },
-      accent: '#EA4335',
-      pillBg: '#FAD2CF',
-      shortDesc: {
-        en: 'Multi-agent urban traffic & pedestrian flow simulator with live bottleneck heatmaps.',
-        vi: 'Mô phỏng dòng giao thông & người đi bộ đa tác tử kèm bản đồ nhiệt điểm nghẽn.'
-      },
-      fullDesc: {
-        en: 'Models thousands of autonomous agents navigating customizable intersections and public spaces, allowing users to tweak signal timing and observe emergent congestion patterns.',
-        vi: 'Mô phỏng hàng nghìn tác tử tự hành di chuyển qua các giao lộ và không gian công cộng tùy chỉnh, cho phép thay đổi nhịp đèn và quan sát điểm ùn tắc trực tiếp.'
-      },
-      tags: ['C++', 'Multi-Agent', 'Simulation', 'Data Viz'],
-      gradient: '#EA4335',
-      iconSvg: `<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>`
-    },
-    {
-      id: 'physics-lab-3d',
-      title: 'Physics Lab 3D',
-      category: 'sim',
-      categoryLabel: { en: 'Simulation', vi: 'Mô phỏng' },
-      accent: '#EA4335',
-      pillBg: '#FAD2CF',
-      shortDesc: {
-        en: 'Interactive Three.js particle, cloth, and fluid sandbox directly in the browser.',
-        vi: 'Sandbox mô phỏng hạt, vải và chất lỏng 3D tương tác bằng Three.js trên trình duyệt.'
-      },
-      fullDesc: {
-        en: 'A playful real-time physics laboratory where learners adjust gravity, wind fields, and spring constraints to watch particle systems and soft bodies respond instantaneously.',
-        vi: 'Phòng thí nghiệm vật lý thời gian thực cho phép điều chỉnh trọng lực, trường gió và lực đàn hồi để quan sát hệ hạt cùng vật thể mềm phản ứng tức thì.'
-      },
-      tags: ['Three.js', 'WebGL', 'GLSL', 'Physics'],
-      gradient: '#C5221F',
-      iconSvg: `<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>`
-    },
-    // Extra 4 projects on "Show More"
-    {
-      id: 'gesture-synth',
-      title: 'GesturePlay ML',
-      category: 'ai',
-      categoryLabel: { en: 'AI & ML', vi: 'AI & ML' },
-      accent: '#4285F4',
-      pillBg: '#D2E3FC',
-      shortDesc: {
-        en: 'Hand-tracking interactive music & visual synthesizer powered by MediaPipe.',
-        vi: 'Trình tạo âm thanh và hình ảnh tương tác bằng chuyển động tay với MediaPipe.'
-      },
-      fullDesc: {
-        en: 'Maps finger landmarks from webcam video into real-time Web Audio chords and generative geometric shaders for playful interactive installations.',
-        vi: 'Ánh xạ chuyển động các khớp ngón tay từ webcam sang hợp âm Web Audio và shader hình học thời gian thực cho các trải nghiệm nghệ thuật tương tác.'
-      },
-      tags: ['MediaPipe', 'JavaScript', 'Web Audio'],
-      gradient: '#4285F4',
-      iconSvg: `<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>`,
-      extra: true
-    },
-    {
-      id: 'pixel-dungeon-ai',
-      title: 'RL Maze Arena',
-      category: 'game',
-      categoryLabel: { en: 'Game Dev', vi: 'Game Dev' },
-      accent: '#34A853',
-      pillBg: '#CEEAD6',
-      shortDesc: {
-        en: 'Watch reinforcement-learning bots train live to solve procedurally generated mazes.',
-        vi: 'Quan sát bot Học tăng cường (RL) tự luyện tập vượt mê cung sinh ngẫu nhiên trực tiếp.'
-      },
-      fullDesc: {
-        en: 'Combines game visualization with Q-learning and PPO agent training so players can race against AI agents or redesign walls mid-training.',
-        vi: 'Kết hợp trực quan hóa game cùng thuật toán Q-learning/PPO giúp người chơi thi đấu trực tiếp với bot AI hoặc thay đổi chướng ngại vật ngay lúc huấn luyện.'
-      },
-      tags: ['Reinforcement Learning', 'Python', 'Canvas'],
-      gradient: '#34A853',
-      iconSvg: `<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M4 10h6v6M14 4v8h6"/></svg>`,
-      extra: true
-    },
-    {
-      id: 'devfest-kit',
-      title: 'GDG Event Kit',
-      category: 'web',
-      categoryLabel: { en: 'Web & App', vi: 'Web & App' },
-      accent: '#F9AB00',
-      pillBg: '#FEEFC3',
-      shortDesc: {
-        en: 'Instant badge & speaker-card generator styled for developer community events.',
-        vi: 'Trình tạo huy hiệu & thẻ diễn giả tự động cho các sự kiện cộng đồng công nghệ.'
-      },
-      fullDesc: {
-        en: 'A lightweight web tool letting organizers generate consistent Google-colored circular badges, schedule cards, and social graphics in seconds.',
-        vi: 'Công cụ web gọn nhẹ giúp ban tổ chức tạo nhanh huy hiệu tròn, lịch trình và ảnh truyền thông đồng bộ bảng màu Google chỉ trong vài giây.'
-      },
-      tags: ['React', 'SVG', 'Canvas Export'],
-      gradient: '#F9AB00',
-      iconSvg: `<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>`,
-      extra: true
-    },
-    {
-      id: 'ecogrid-sim',
-      title: 'EcoGrid Sim',
-      category: 'sim',
-      categoryLabel: { en: 'Simulation', vi: 'Mô phỏng' },
-      accent: '#EA4335',
-      pillBg: '#FAD2CF',
-      shortDesc: {
-        en: 'Interactive renewable energy & smart-grid balancing simulation for city planning.',
-        vi: 'Mô phỏng cân bằng lưới điện thông minh và năng lượng tái tạo cho đô thị.'
-      },
-      fullDesc: {
-        en: 'Simulates solar, wind, battery storage, and peak urban demand cycles across weather scenarios with live stability graphs and optimization hints.',
-        vi: 'Mô phỏng chu kỳ năng lượng mặt trời, điện gió, pin lưu trữ và nhu cầu giờ cao điểm theo nhiều kịch bản thời tiết cùng biểu đồ ổn định trực quan.'
-      },
-      tags: ['Python', 'Simulation', 'TypeScript', 'Charts'],
-      gradient: '#EA4335',
-      iconSvg: `<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>`,
-      extra: true
+      "accent": "#EA4335",
+      "pillBg": "#FAD2CF",
+      "icons": [
+        {
+          "gradient": "#EA4335",
+          "iconSvg": "<svg viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83\"/></svg>"
+        },
+        {
+          "gradient": "#C5221F",
+          "iconSvg": "<svg viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2L2 7l10 5 10-5-10-5z\"/><path d=\"M2 17l10 5 10-5\"/><path d=\"M2 12l10 5 10-5\"/></svg>"
+        },
+        {
+          "gradient": "#EA4335",
+          "iconSvg": "<svg viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polygon points=\"13 2 3 14 12 14 11 22 21 10 12 10 13 2\"/></svg>"
+        }
+      ]
     }
-  ];
+  };
+  const previewCount = 8;
+  const PROJECTS = portfolioProjects.filter(p => p.visible !== false).map((project, index) => {
+    const { icons, ...style } = projectStyles[project.category] || projectStyles.web;
+    return { ...project, ...style, ...(icons[project.icon - 1] || icons[0]), id: String(index) };
+  });
 
   /* ========================================================================
      DOM References & State
@@ -1356,11 +1216,9 @@
   }
 
   function renderProjects() {
-    const filtered = PROJECTS.filter((p) => {
-      const matchCat = currentFilter === 'all' || p.category === currentFilter;
-      const matchExtra = showingAllProjects || !p.extra || currentFilter !== 'all';
-      return matchCat && matchExtra;
-    });
+    const filtered = currentFilter === 'all'
+      ? (showingAllProjects ? PROJECTS : PROJECTS.slice(0, previewCount))
+      : PROJECTS.filter(p => p.category === currentFilter);
 
     projectsGrid.innerHTML = '';
 
@@ -1383,7 +1241,7 @@
       projectsGrid.appendChild(card);
     });
 
-    if (currentFilter === 'all') {
+    if (currentFilter === 'all' && PROJECTS.length > previewCount) {
       toggleMoreBtn.style.display = 'inline-flex';
       toggleMoreBtn.textContent = showingAllProjects ? t('projects.showLess') : t('projects.showMore');
     } else {
@@ -1449,7 +1307,7 @@
   projectsGrid.addEventListener('click', (e) => {
     const btn = e.target.closest('.project-more-btn');
     if (!btn) return;
-    const project = PROJECTS.find((p) => p.id === btn.dataset.projectId);
+    const project = PROJECTS[btn.dataset.projectId];
     if (!project) return;
     openModal({
       iconSvg: project.iconSvg,
